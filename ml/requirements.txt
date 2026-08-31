@@ -1,0 +1,23 @@
+# PitchSense — ML Training Dependencies
+# (includes backend requirements plus training-specific packages)
+
+# Data processing
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Modeling
+scikit-learn>=1.6.0
+xgboost>=2.1.0
+lightgbm>=4.5.0
+
+# Explainability
+shap>=0.46.0
+
+# Serialization
+joblib>=1.4.0
+
+# Visualization
+matplotlib>=3.9.0
+
+# Utilities
+scipy>=1.14.0
